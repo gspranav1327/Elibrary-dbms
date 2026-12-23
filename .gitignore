@@ -1,0 +1,17 @@
+# Compiled Java binaries
+bin/
+*.class
+
+# Node dependencies (re-installable via package.json)
+node_modules/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Logs and runtime files
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
